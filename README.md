@@ -4,7 +4,7 @@ A tiny practice repo for learning the GitHub PR workflow.
 
 ## What is this?
 
-This repo demonstrates a simple greeting funciton and how to contribute
+This repo demonstrates a simple greeting function and how to contribute
 changes via pull requests.
 
 ## Usage
